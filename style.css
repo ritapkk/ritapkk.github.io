@@ -1,0 +1,12 @@
+p{
+color:red;
+font-size:x-large;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+}   
+
+body{
+    background-color: aquamarine;
+    max-width: 800px;
+    margin: auto;
+}
+
